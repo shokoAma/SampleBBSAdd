@@ -12,16 +12,12 @@
     <!--  LoginServletにデータを送信するformを宣言する. 登録処理なので，methodはpostを指定．
 	後はentryArticle.jspと同様なので，そちらのコメントを参考にするとよい．-->
 	<div id="form">
-	<p class="form-title" >データ入力サンプル</p>
+	<p class="form-title" >ご意見・ご要望</p>
 	
 	
 	<form action="./MyInputServlet" method="post"> 
-		<p><label>名前：<input type="text" name="data" size="30" maxlength="20"></label></p>
-		<p><label>住所：<input type="text" name="data2" size="30" maxlength="20"></label></p>
-		<input type="color" id="head" name="head" value="#a66465" ></p>
-		<input type="color" id="body" name="body" value="#b6b73c" ></p>
-		<input type="date" id="start" name="trip-start" value="2018-07-22" 
-		min="2018-01-01" max="2018-12-31" ></p>
+		<p><label>ID：<input type="text" name="data" size="30" maxlength="20"></label></p>
+		<p><label>ご意見・ご要望の内容：<input type="text" name="data2" size="30" maxlength="100"></label></p>
 		<p><input type="submit" value="送信"></p>
 	</form>
 	
