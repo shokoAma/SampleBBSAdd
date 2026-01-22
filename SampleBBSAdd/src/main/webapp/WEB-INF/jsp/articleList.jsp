@@ -24,8 +24,8 @@
 	ハイパーリンクによるアクセスは，GETアクセスとなり，サーブレットのdoGet()が呼ばれる． -->
 	<a href = ./EntryArticlePageServlet>新規記事登録</a><br><br>
 
-	<!--  myjspにつなげる -->
-	<a href = ./MyServlet>マイページ</a><br><br>
+	<!--  MyServletにハイパーリンク -->
+	<a href = ./MyServlet>ご意見・ご要望</a><br><br>
 	
 
 	<!-- 直前のサーブレットでrequestにsetAttributeしておいたオブジェクトを取り出す．

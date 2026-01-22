@@ -3,6 +3,7 @@ package servlet;
 import java.io.IOException;
 import java.util.List;
 
+import javax.servlet.RequestDispatcher;
 import javax.servlet.ServletException;
 import javax.servlet.annotation.WebServlet;
 import javax.servlet.http.HttpServlet;
@@ -26,14 +27,14 @@ public class MyInputServlet extends HttpServlet {
         super();
     }
 
-
-
+  
 	/**
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
 		//requestから受け取る値の文字コードをUTF-8に設定．これがないと，たまに文字化けする．
 		request.setCharacterEncoding("UTF-8");
+		
 				
 		//requestから，"data"というnameの値を取得
 		String data = request.getParameter("data");
@@ -59,6 +60,11 @@ public class MyInputServlet extends HttpServlet {
 					+mdlist.get(i).getEntryDatatime()
 					);
 		}
+		
+
+		//送信ボタンを押したらmyjspClear.jspに飛ぶ
+		RequestDispatcher dispatcher = request.getRequestDispatcher("./WEB-INF/jsp/myjspClear.jsp");
+		dispatcher.forward(request, response);
 
 	}
 
